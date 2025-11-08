@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hamdan Khan — Portfolio & Blog</title>
+  <meta name="description" content="Hamdan Khan — Developer, Designer & Writer. Portfolio + Blog template with dark mode and animations." />
+
+  <!-- PASTE ADSENSE SITE VERIFICATION SCRIPT HERE (if provided) -->
+  <!-- Example:
+  <script data-ad-client="ca-pub-XXXXXXXXXXXX" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+  -->
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="#">Hamdan Khan</a>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button id="darkModeToggle" class="icon-btn" aria-label="Toggle dark mode">🌙</button>
+        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+
+    <!-- mobile nav -->
+    <div id="mobileNav" class="mobile-nav">
+      <a href="about">About</a>
+      <a href="projects">Projects</a>
+      <a href="blog">Blog</a>
+      <a href="contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title">Hi — I’m <span class="name">Hamdan</span></h1>
+          <p class="typing"><span id="typed"></span><span class="cursor">|</span></p>
+          <p class="hero-sub">I build fast, beautiful websites & write about tech and web design.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary">My Work</a>
+            <a href="#blog" class="btn outline">Read Posts</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <h4>Quick Info</h4>
+          <ul class="meta">
+            <li><strong>Role:</strong> Web Developer</li>
+            <li><strong>Location:</strong> Pakistan</li>
+            <li><strong>Email:</strong> <a href="mailto:hamdankhankpk99@gmail.com">you@example.com</a></li>
+          </ul>
+
+          <div class="ad-placeholder small">
+            <!-- Paste ad unit here once approved -->
+            <small>Ad placeholder</small>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section container card fade-up">
+      <h2>About</h2>
+      <p>I'm a developer and designer focused on performant front-end, clean UI, and useful blog content. Replace this with your real bio and 3–5 short paragraphs describing skills, experience, and what you offer.</p>
+
+      <div class="skills">
+        <span class="pill">HTML</span>
+        <span class="pill">CSS</span>
+        <span class="pill">JavaScript</span>
+        <span class="pill">React</span>
+        <span class="pill">UX</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Selected Projects</h2>
+      <div class="grid projects-grid fade-up">
+        <article class="project-card hover-lift">
+          <div class="project-head">
+            <h3>Portfolio Redesign</h3>
+            <span class="tag">UI / Frontend</span>
+          </div>
+          <p>Modern portfolio with animated interactions and responsive layout.</p>
+          <a class="card-cta" href="#">View case</a>
+        </article>
+
+        <article class="project-card hover-lift">
+          <div class="project-head">
+            <h3>Blog Platform</h3>
+            <span class="tag">Writing / Dev</span>
+          </div>
+          <p>Custom blog template focused on readability & SEO-friendly structure.</p>
+          <a class="card-cta" href="#">Read</a>
+        </article>
+
+        <article class="project-card hover-lift">
+          <div class="project-head">
+            <h3>Landing Page</h3>
+            <span class="tag">Marketing</span>
+          </div>
+          <p>High-converting landing page optimized for speed and clarity.</p>
+          <a class="card-cta" href="#">Live demo</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="blog" class="section container card fade-up">
+      <h2>Latest Posts</h2>
+      <div class="posts-list">
+        <article class="post hover-lift">
+          <h3>How to Build a Fast Portfolio</h3>
+          <p>Short intro — write ~300+ words in full posts to help AdSense approval.</p>
+          <a href="#" class="read-more">Read →</a>
+        </article>
+
+        <article class="post hover-lift">
+          <h3>Designing for Performance</h3>
+          <p>Tips on optimizing images, fonts, and CSS for speed.</p>
+          <a href="#" class="read-more">Read →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container card fade-up">
+      <h2>Contact</h2>
+      <p>Want to work together or ask a question? Email me at <a href="mailto:you@example.com">you@example.com</a> or use the socials below.</p>
+      <div class="socials">
+        <a href="#" class="pill">Twitter</a>
+        <a href="#" class="pill">GitHub</a>
+        <a href="#" class="pill">LinkedIn</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <div>© <span id="year"></span> Hamdan Khan</div>
+        <div><a href="privacy.html">Privacy Policy</a></div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
